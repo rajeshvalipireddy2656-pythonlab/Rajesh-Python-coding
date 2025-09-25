@@ -1,0 +1,8 @@
+# Dictionary to list of values
+
+student = {'name': 'john', 'age': 20, 'grade':'A'}
+
+values_list = list(student.values())
+
+print(values_list)
+
